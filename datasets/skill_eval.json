@@ -1,0 +1,42 @@
+[
+  {
+    "id": "eval_1",
+    "text": "B.Tech AI & Data Science candidate skilled in Python, Pandas, NumPy, SQL, Power BI, Data Visualization, and Communication.",
+    "expected_skills": ["Python", "Pandas", "NumPy", "SQL", "Power BI", "Data Visualization", "Communication"]
+  },
+  {
+    "id": "eval_2",
+    "text": "Machine Learning Engineer intern experienced with ml, sklearn, XGBoost, Feature Engineering, Model Evaluation, Docker, and Git.",
+    "expected_skills": ["Machine Learning", "Scikit-learn", "XGBoost", "Feature Engineering", "Model Evaluation", "Docker", "Git"]
+  },
+  {
+    "id": "eval_3",
+    "text": "Built dl models using PyTorch, TensorFlow, OpenCV for Computer Vision and nlp pipelines with HuggingFace Transformers.",
+    "expected_skills": ["Deep Learning", "PyTorch", "TensorFlow", "Computer Vision", "Natural Language Processing", "Transformers"]
+  },
+  {
+    "id": "eval_4",
+    "text": "Full stack web developer proficient in JavaScript, TypeScript, ReactJS, Tailwind CSS, Node.js, FastAPI, PostgreSQL, and REST APIs.",
+    "expected_skills": ["JavaScript", "TypeScript", "React", "Tailwind CSS", "Node.js", "FastAPI", "PostgreSQL", "REST APIs"]
+  },
+  {
+    "id": "eval_5",
+    "text": "Data Engineer intern working with PySpark, ETL, Airflow, AWS, Linux, MySQL, and Database Design.",
+    "expected_skills": ["Apache Spark", "ETL", "AWS", "Linux", "MySQL", "Database Design"]
+  },
+  {
+    "id": "eval_6",
+    "text": "Business Analyst skilled in Excel, Tableau, SQL, Statistics, Exploratory Data Analysis, Presentation Skills, and Teamwork.",
+    "expected_skills": ["Excel", "Tableau", "SQL", "Statistics", "Exploratory Data Analysis", "Presentation Skills", "Teamwork"]
+  },
+  {
+    "id": "eval_7",
+    "text": "Implemented Generative AI chatbots using Large Language Models, RAG, Python, FastAPI, Redis, and MongoDB.",
+    "expected_skills": ["Large Language Models", "Python", "FastAPI", "Redis", "MongoDB"]
+  },
+  {
+    "id": "eval_8",
+    "text": "Software developer with strong C++, Java, Go, Kubernetes, CI/CD, Problem Solving, and Agile Methodology experience.",
+    "expected_skills": ["C++", "Java", "Go", "Kubernetes", "CI/CD", "Problem Solving", "Agile Methodology"]
+  }
+]

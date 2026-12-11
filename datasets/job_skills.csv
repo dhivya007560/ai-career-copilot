@@ -1,0 +1,128 @@
+job_id,skill_name,importance,weight
+1,SQL,important,1.0
+1,Python,important,1.0
+1,Pandas,important,1.0
+1,Excel,important,1.0
+1,Power BI,important,1.0
+1,Data Analysis,important,1.0
+1,Exploratory Data Analysis,important,1.0
+1,Data Visualization,optional,0.6
+1,Communication,optional,0.6
+2,SQL,important,1.0
+2,PostgreSQL,important,1.0
+2,Tableau,important,1.0
+2,Power BI,important,1.0
+2,Statistics,important,1.0
+2,Data Analysis,important,1.0
+2,Python,optional,0.6
+2,Presentation Skills,optional,0.6
+3,Python,important,1.0
+3,Pandas,important,1.0
+3,NumPy,important,1.0
+3,Scikit-learn,important,1.0
+3,Machine Learning,important,1.0
+3,Statistics,important,1.0
+3,Feature Engineering,important,1.0
+3,SQL,optional,0.6
+3,Model Evaluation,optional,0.6
+3,Communication,optional,0.6
+4,Python,important,1.0
+4,Machine Learning,important,1.0
+4,Scikit-learn,important,1.0
+4,XGBoost,important,1.0
+4,Time Series Forecasting,important,1.0
+4,Apache Spark,important,1.0
+4,SQL,important,1.0
+4,Model Evaluation,optional,0.6
+4,Teamwork,optional,0.6
+5,Python,important,1.0
+5,Machine Learning,important,1.0
+5,Scikit-learn,important,1.0
+5,XGBoost,important,1.0
+5,FastAPI,important,1.0
+5,Docker,important,1.0
+5,PostgreSQL,important,1.0
+5,Feature Engineering,optional,0.6
+5,CI/CD,optional,0.6
+5,Git,optional,0.6
+6,Python,important,1.0
+6,Machine Learning,important,1.0
+6,PyTorch,important,1.0
+6,Docker,important,1.0
+6,Kubernetes,important,1.0
+6,AWS,important,1.0
+6,CI/CD,important,1.0
+6,Linux,optional,0.6
+6,Git,optional,0.6
+7,Python,important,1.0
+7,Deep Learning,important,1.0
+7,PyTorch,important,1.0
+7,Natural Language Processing,important,1.0
+7,Transformers,important,1.0
+7,Large Language Models,important,1.0
+7,FastAPI,important,1.0
+7,Docker,optional,0.6
+7,PostgreSQL,optional,0.6
+7,SQLAlchemy,optional,0.6
+8,Python,important,1.0
+8,Deep Learning,important,1.0
+8,PyTorch,important,1.0
+8,TensorFlow,important,1.0
+8,Computer Vision,important,1.0
+8,Keras,optional,0.6
+8,Linux,optional,0.6
+8,Docker,optional,0.6
+9,Python,important,1.0
+9,FastAPI,important,1.0
+9,Django,important,1.0
+9,REST APIs,important,1.0
+9,PostgreSQL,important,1.0
+9,SQLAlchemy,important,1.0
+9,Git,important,1.0
+9,Docker,optional,0.6
+9,Agile Methodology,optional,0.6
+10,Python,important,1.0
+10,Flask,important,1.0
+10,FastAPI,important,1.0
+10,ETL,important,1.0
+10,SQL,important,1.0
+10,PostgreSQL,important,1.0
+10,Redis,optional,0.6
+10,Linux,optional,0.6
+10,Problem Solving,optional,0.6
+11,React,important,1.0
+11,JavaScript,important,1.0
+11,TypeScript,important,1.0
+11,Tailwind CSS,important,1.0
+11,HTML5,important,1.0
+11,CSS3,important,1.0
+11,FastAPI,important,1.0
+11,PostgreSQL,important,1.0
+11,REST APIs,optional,0.6
+11,Git,optional,0.6
+12,React,important,1.0
+12,JavaScript,important,1.0
+12,TypeScript,important,1.0
+12,Node.js,important,1.0
+12,MongoDB,important,1.0
+12,Tailwind CSS,important,1.0
+12,Git,important,1.0
+12,PostgreSQL,optional,0.6
+12,CI/CD,optional,0.6
+13,SQL,important,1.0
+13,Excel,important,1.0
+13,Power BI,important,1.0
+13,Data Analysis,important,1.0
+13,Communication,important,1.0
+13,Presentation Skills,important,1.0
+13,Agile Methodology,important,1.0
+13,Tableau,optional,0.6
+13,Critical Thinking,optional,0.6
+14,SQL,important,1.0
+14,Excel,important,1.0
+14,Tableau,important,1.0
+14,Exploratory Data Analysis,important,1.0
+14,Statistics,important,1.0
+14,Communication,important,1.0
+14,Data Visualization,optional,0.6
+14,Presentation Skills,optional,0.6

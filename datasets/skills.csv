@@ -1,0 +1,70 @@
+name,normalized_name,category,synonyms,description
+Python,python,Programming Languages,py|python3,General-purpose programming language widely used in AI/ML and backend engineering
+Java,java,Programming Languages,core java|java se,Object-oriented programming language for enterprise systems
+C++,cpp,Programming Languages,c++|cplusplus,High-performance systems and algorithmic programming language
+JavaScript,javascript,Programming Languages,js|ecmascript|es6,Core scripting language for web applications
+TypeScript,typescript,Programming Languages,ts,Statically typed superset of JavaScript
+SQL,sql,Programming Languages,structured query language|t-sql|pl/sql,Query language for relational databases
+R,r,Programming Languages,r programming|r language|rstudio,Statistical computing and data analysis language
+Go,go,Programming Languages,golang,Compiled concurrency-focused programming language
+C#,csharp,Programming Languages,c#|c sharp|.net,Object-oriented language for backend and enterprise apps
+Pandas,pandas,Data Science,pandas dataframe,Python data manipulation and analysis library
+NumPy,numpy,Data Science,numerical python,Array computing and linear algebra library for Python
+Data Analysis,data_analysis,Data Science,data analytics|analytical skills,Inspecting cleaning and transforming data to discover insights
+Data Visualization,data_visualization,Data Science,data viz|matplotlib|seaborn|plotly,Visual communication of quantitative findings
+Statistics,statistics,Data Science,statistical analysis|probability and statistics|hypothesis testing,Mathematical foundations for data science and inference
+Exploratory Data Analysis,exploratory_data_analysis,Data Science,eda,Summarizing main dataset characteristics visually and quantitatively
+Power BI,power_bi,Data Science,powerbi|microsoft power bi|dax,Business intelligence and interactive dashboarding tool
+Tableau,tableau,Data Science,tableau desktop,Visual analytics and BI reporting platform
+Excel,excel,Data Science,microsoft excel|ms excel|spreadsheets,Spreadsheet modeling pivot tables and data reporting
+Apache Spark,apache_spark,Data Science,spark|pyspark,Distributed big data processing engine
+ETL,etl,Data Science,extract transform load|data pipelines|data engineering,Building automated data ingestion and transformation pipelines
+Feature Engineering,feature_engineering,Data Science,feature selection,Creating informative features for predictive models
+Machine Learning,machine_learning,Machine Learning,ml|predictive modeling|supervised learning|unsupervised learning,Designing algorithms that learn patterns from data
+Scikit-learn,scikit_learn,Machine Learning,sklearn|scikit learn,Python library for classical machine learning models
+Regression,regression,Machine Learning,linear regression|logistic regression,Predictive modeling for continuous and binary outcomes
+Classification,classification,Machine Learning,random forest|decision trees|svm,Supervised categorization of structured or unstructured records
+Clustering,clustering,Machine Learning,k-means|kmeans|unsupervised clustering,Grouping unlabeled observations by similarity
+XGBoost,xgboost,Machine Learning,gradient boosting|lightgbm,Gradient boosted decision tree frameworks for tabular ML
+Model Evaluation,model_evaluation,Machine Learning,cross validation|roc auc|f1 score|hyperparameter tuning,Validating generalization and tuning ML models
+Time Series Forecasting,time_series_forecasting,Machine Learning,time series|arima|forecasting,Modeling sequential temporal patterns
+Deep Learning,deep_learning,Deep Learning,dl|neural networks|ann|cnn|rnn,Multi-layer representation learning architectures
+PyTorch,pytorch,Deep Learning,torch,Dynamic computation graph deep learning framework
+TensorFlow,tensorflow,Deep Learning,tf,End-to-end deep learning training and deployment framework
+Keras,keras,Deep Learning,tf.keras,High-level neural network API
+Computer Vision,computer_vision,Deep Learning,cv|opencv|image processing|object detection,Visual understanding from images and video
+Natural Language Processing,natural_language_processing,Deep Learning,nlp|text mining|spacy|nltk|sentiment analysis,Computational processing and understanding of human language
+Transformers,transformers,Deep Learning,huggingface|hugging face|bert|sentence transformers,Attention-based neural architectures for NLP and embeddings
+Large Language Models,large_language_models,Deep Learning,llm|llms|generative ai|rag|prompt engineering,Foundation language models and retrieval-augmented systems
+React,react,Web Development,reactjs|react.js,Component-based frontend JavaScript library
+HTML5,html5,Web Development,html|semantic html,Markup language for structuring web pages
+CSS3,css3,Web Development,css|flexbox|css grid,Styling language for web layouts
+Tailwind CSS,tailwind_css,Web Development,tailwindcss|tailwind,Utility-first CSS framework
+FastAPI,fastapi,Web Development,fast api,High-performance Python REST API framework
+Django,django,Web Development,django rest framework|drf,Batteries-included Python web framework
+Flask,flask,Web Development,flask api,Lightweight Python web microframework
+Node.js,nodejs,Web Development,node|node.js|express|expressjs|express.js,Server-side JavaScript runtime and web API ecosystem
+REST APIs,rest_apis,Web Development,rest api|restful apis|api design|microservices,Designing HTTP resource-oriented web services
+Git,git,Web Development,github|gitlab|version control,Distributed version control and collaboration
+Docker,docker,Web Development,containerization|containers,Packaging applications in portable containers
+PostgreSQL,postgresql,Database,postgres|psql|pgvector,Advanced open-source relational database
+MySQL,mysql,Database,mariadb,Widely used relational database management system
+MongoDB,mongodb,Database,mongo|nosql,Document-oriented NoSQL database
+SQLite,sqlite,Database,sqlite3,Embedded relational SQL database
+Redis,redis,Database,in-memory cache,In-memory key-value data store
+Database Design,database_design,Database,data modeling|schema design|erd|normalization,Relational schema design indexing and normalization
+SQLAlchemy,sqlalchemy,Database,orm|alembic,Python SQL toolkit and object-relational mapper
+AWS,aws,Cloud Computing,amazon web services|ec2|s3|aws lambda,Amazon cloud infrastructure and managed services
+Microsoft Azure,microsoft_azure,Cloud Computing,azure,Microsoft cloud platform and AI services
+Google Cloud Platform,google_cloud_platform,Cloud Computing,gcp|google cloud|bigquery,Google cloud infrastructure and analytics services
+Kubernetes,kubernetes,Cloud Computing,k8s,Container orchestration platform
+CI/CD,ci_cd,Cloud Computing,cicd|github actions|jenkins|devops,Continuous integration and automated deployment pipelines
+Linux,linux,Cloud Computing,bash|shell scripting|ubuntu,Unix-like operating system and command-line tooling
+Communication,communication,Soft Skills,verbal communication|written communication|interpersonal skills,Clear technical and stakeholder communication
+Problem Solving,problem_solving,Soft Skills,analytical thinking|debugging|troubleshooting,Structured diagnosis and resolution of complex challenges
+Teamwork,teamwork,Soft Skills,collaboration|cross-functional collaboration|team player,Working effectively across multidisciplinary teams
+Leadership,leadership,Soft Skills,mentoring|project ownership|initiative,Guiding peers and driving projects to completion
+Critical Thinking,critical_thinking,Soft Skills,decision making,Objective evaluation of evidence and trade-offs
+Time Management,time_management,Soft Skills,prioritization|multitasking,Delivering milestones reliably under deadlines
+Presentation Skills,presentation_skills,Soft Skills,public speaking|storytelling|data storytelling,Presenting findings clearly to technical and business audiences
+Agile Methodology,agile_methodology,Soft Skills,agile|scrum|kanban,Iterative software and analytics delivery practices
