@@ -202,7 +202,7 @@ Protected endpoints require `Authorization: Bearer <access_token>`.
 ## 8. Testing & Model Evaluation
 
 ```powershell
-# 1. Backend Pytest suite (17 tests)
+# 1. Backend Pytest suite (18 tests)
 cd "E:\PROJECT\AI CAREER COPILOT"
 .\.venv\Scripts\pytest.exe backend/tests/ -v
 
@@ -222,21 +222,16 @@ cd "E:\PROJECT\AI CAREER COPILOT"
 
 ### Part A: Backend & PostgreSQL on Render (`render.yaml`)
 1. Push this repository to GitHub (verify `.env`, `*.db`, `.venv/`, `backend/uploads/*`, and `frontend/node_modules/` are ignored).
-2. In Render, create a **Blueprint** from your GitHub repo using `render.yaml`, or configure a Python Web Service from the **repository root** (so `backend/`, `ml/`, and `datasets/` are all present):
+2. In Render, create a **Blueprint** from your GitHub repo using `render.yaml`. Both `ai-career-copilot-api` (`web`) and `ai-career-copilot-db` (`PostgreSQL`) are configured with `plan: free` *(note: Render may still request billing verification depending on workspace or account requirements)*:
    - **Build Command:** `pip install -r backend/requirements.txt && python -m spacy download en_core_web_sm`
    - **Start Command:** `cd backend && alembic upgrade head && python -m app.database.seed && uvicorn app.main:app --host 0.0.0.0 --port $PORT`
    - **Health Check Path:** `/health`
-3. Attach a **Render Managed PostgreSQL** database and configure environment variables:
-   - `APP_ENV=production`
-   - `DEBUG=false`
-   - `DATABASE_URL=<Render PostgreSQL Internal/External Connection String>`
-   - `JWT_SECRET_KEY=<32+ char random secret>`
-   - `CORS_ORIGINS=https://<your-frontend>.vercel.app`
-   - `UPLOAD_DIR=/var/data/uploads` *(if using a Persistent Disk)*
-   - `MAX_UPLOAD_SIZE_MB=5`
-   - `SPACY_MODEL=en_core_web_sm`
-   - `EMBEDDING_MODEL=all-MiniLM-L6-v2`
-4. **Persistent File Storage Requirement:** Render's default container filesystem is **ephemeral** (uploaded files in `backend/uploads/` are lost on restart/redeploy). For production persistence of original PDF/DOCX files, attach a **Render Persistent Disk** mounted at `/var/data/uploads` (set `UPLOAD_DIR=/var/data/uploads`), or migrate storage to S3/Cloudflare R2. *(Extracted text and `parsed_data` remain persisted in PostgreSQL.)*
+3. When prompted for `CORS_ORIGINS`, enter your Vercel frontend URL (without a trailing slash, e.g. `https://your-app.vercel.app`). `JWT_SECRET_KEY` and `DATABASE_URL` are auto-configured by `render.yaml`, alongside `OMP_NUM_THREADS=1`, `MKL_NUM_THREADS=1`, and `TOKENIZERS_PARALLELISM=false` to keep PyTorch/HuggingFace memory usage minimal.
+4. **Render Free-Tier Limitations:**
+   - **512 MB RAM / ~0.1 CPU Limit (Web Service):** Free web services have 512 MB RAM. Because this backend uses `spaCy`, `PyTorch`, and `all-MiniLM-L6-v2` (loaded lazily on match/recommendation requests), peak RAM usage can approach the 512 MB ceiling under concurrent traffic.
+   - **Inactivity Spin-Down & Cold Starts:** Free web services sleep after **15 minutes** of inactivity; the next request experiences a **~50–60 second cold start** while the container and ML models reload (750 free instance hours/month per workspace).
+   - **Temporary / Ephemeral File Storage:** Render does **not** allow persistent disks on `plan: free` services. Uploaded PDF/DOCX files stored in `backend/uploads/` are temporary and lost on restart or redeploy *(extracted text, `parsed_data`, skills, matches, roadmaps, and history remain persisted in PostgreSQL)*. For persistent original file storage, upgrade to a paid plan with a Render Persistent Disk (`/var/data/uploads`) or use S3/Cloudflare R2.
+   - **30-Day PostgreSQL Expiration:** Newly created Render Free PostgreSQL databases **expire after 30 days** (with a 14-day grace period before deletion unless upgraded), are limited to **1 GB storage**, **256 MB RAM**, **1 free database per workspace**, and include **no automated backups**.
 
 ### Part B: Frontend on Vercel (`frontend/vercel.json`)
 1. Import the GitHub repository in Vercel and set **Root Directory** to `frontend`.
@@ -252,5 +247,5 @@ cd "E:\PROJECT\AI CAREER COPILOT"
 
 ## 10. Verification Status
 
-- **Verified Locally:** Auth, PDF/DOCX parsing & security checks, spaCy skill extraction (Micro F1 `0.9815`), `all-MiniLM-L6-v2` embeddings & weighted recommendations, skill gap diagnostics, learning roadmaps, DB-backed dashboard analytics, offline PostgreSQL Alembic DDL (`alembic upgrade head --sql`), 17/17 Pytest tests, 3/3 Vitest tests, Vite production build, and 18/18 live Edge browser checks across all 12 pages (desktop + mobile `390×844`).
+- **Verified Locally:** Auth, PDF/DOCX parsing & security checks, spaCy skill extraction (Micro F1 `0.9815`), `all-MiniLM-L6-v2` embeddings & weighted recommendations, skill gap diagnostics, learning roadmaps, DB-backed dashboard analytics, offline PostgreSQL Alembic DDL (`alembic upgrade head --sql`), 18/18 Pytest tests, 3/3 Vitest tests, Vite production build, and 18/18 live Edge browser checks across all 12 pages (desktop + mobile `390×844`).
 - **Pending Live Verification:** Live PostgreSQL server execution (PostgreSQL is not installed on this local Windows machine) and live cloud deployment on Render/Vercel.
